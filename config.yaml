@@ -1,0 +1,12 @@
+models:
+  gemma-4-31b:
+    cmd: llama-server --port ${PORT} -m models/gemma-4-31b.gguf -c 32768
+    
+  deepseek-r1-32b:
+    cmd: llama-server --port ${PORT} -m models/deepseek-r1-32b.gguf -c 32768
+    
+  gemma-4-26b:
+    cmd: llama-server --port ${PORT} -m models/gemma-4-26b-a4b.gguf -c 16384
+    
+  qwen-1.5b:
+    cmd: llama-server --port ${PORT} -m models/qwen-1.5b.gguf -c 16384

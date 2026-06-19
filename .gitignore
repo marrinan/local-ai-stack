@@ -1,6 +1,8 @@
-# Ignore heavy model files
+# Ignore local model binaries and weights
+models/
 *.gguf
-*.bin
+*.tar.gz
+llama-swap
 
-# Ignore Mac system files
+# Ignore OS overhead
 .DS_Store
